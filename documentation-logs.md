@@ -1,4 +1,4 @@
-Welcome to the 7376212AL136 wiki!
+Welcome to the 7376212AL136 one credit course wiki!
 
 **17.03.2024 - Sunday:**
 * installed go extension in vs code
