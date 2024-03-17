@@ -8,6 +8,7 @@ Welcome to the 7376212AL136 one credit course wiki!
 ![image](https://github.com/nitsnits90/7376212AL136/assets/163708818/45f7aa00-8c96-4a72-8484-ac26d4945ae9)
 
 * name
+
 ![image](https://github.com/nitsnits90/7376212AL136/assets/163708818/d91595fd-2ca5-4568-ac06-5d476238136d)
 
 * roll no
