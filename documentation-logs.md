@@ -14,4 +14,8 @@ Welcome to the 7376212AL136-1credit wiki 😊😊
 <img width="258" alt="image" src="https://github.com/nitsnits90/7376212AL136-1credit/assets/163708818/20f47a52-5ced-4eac-90ff-b19599e26f3a">
 <img width="264" alt="image" src="https://github.com/nitsnits90/7376212AL136-1credit/assets/163708818/dac2b089-52ad-471f-873e-111367addcc0">
 
-* 
+* built docker image
+![image](https://github.com/nitsnits90/7376212AL136-1credit/assets/163708818/81e5a328-612d-40df-a22b-099c5e60b3f3)
+
+* pushed image to hub
+![docker push nits](https://github.com/nitsnits90/7376212AL136-1credit/assets/163708818/35cafcf6-0984-4834-9117-1a2ad5b19da5)
