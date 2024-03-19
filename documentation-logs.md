@@ -1,6 +1,6 @@
 Welcome to the 7376212AL136-1credit wiki 😊😊
 
-**###17.03.2024 - Sunday:**
+**17.03.2024 - Sunday:**
 
 * ##installed go compiler, postman, docker desktop:
 ![image](https://github.com/nitsnits90/7376212AL136-1credit/assets/163708818/a455a47d-b638-4091-afd8-e493236c5d37)
