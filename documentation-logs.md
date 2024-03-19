@@ -17,7 +17,7 @@ Welcome to the 7376212AL136-1credit wiki 😊😊
 * built docker image
 ![image](https://github.com/nitsnits90/7376212AL136-1credit/assets/163708818/81e5a328-612d-40df-a22b-099c5e60b3f3)
 
-* pushed image to hub
+* pushed image to dockerhub
 ![docker push nits](https://github.com/nitsnits90/7376212AL136-1credit/assets/163708818/35cafcf6-0984-4834-9117-1a2ad5b19da5)
 
-* pushed all codes to github repo
+* pushed all source codes to github repo
