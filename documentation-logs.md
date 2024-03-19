@@ -19,3 +19,5 @@ Welcome to the 7376212AL136-1credit wiki 😊😊
 
 * pushed image to hub
 ![docker push nits](https://github.com/nitsnits90/7376212AL136-1credit/assets/163708818/35cafcf6-0984-4834-9117-1a2ad5b19da5)
+
+* pushed all codes to github repo
